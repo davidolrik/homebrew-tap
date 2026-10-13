@@ -5,13 +5,13 @@
 class Overseer < Formula
   desc "SSH Tunnel Manager"
   homepage "https://overseer.olrik.dev/"
-  version "2.9.0"
+  version "2.9.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/davidolrik/overseer/releases/download/v2.9.0/overseer_Darwin_x86_64.tar.gz"
-      sha256 "2bc5b20a7f9a42d6cb491f66b0dc8942d132441593b54b85d6d578c05f701a94"
+      url "https://github.com/davidolrik/overseer/releases/download/v2.9.1/overseer_Darwin_x86_64.tar.gz"
+      sha256 "c532aba6f8c3ae3870cac088035f7f722fa53636ab9f3225c24c35ca30a4f9c2"
 
       define_method(:install) do
         bin.install "overseer"
@@ -21,8 +21,8 @@ class Overseer < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/davidolrik/overseer/releases/download/v2.9.0/overseer_Darwin_arm64.tar.gz"
-      sha256 "c1acc496c763044c0f88c2b397ce752c2bd6be1dded009bca88ef18873c2665a"
+      url "https://github.com/davidolrik/overseer/releases/download/v2.9.1/overseer_Darwin_arm64.tar.gz"
+      sha256 "3e469f466ea01228878ee40ac4cce818e42788e9e3789ba3ee3e96bfb7be3921"
 
       define_method(:install) do
         bin.install "overseer"
@@ -35,8 +35,8 @@ class Overseer < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/davidolrik/overseer/releases/download/v2.9.0/overseer_Linux_x86_64.tar.gz"
-      sha256 "99cf1e37794db37819d328b4fe5f0825499b3fa4c276778d36b0bfddbfc59981"
+      url "https://github.com/davidolrik/overseer/releases/download/v2.9.1/overseer_Linux_x86_64.tar.gz"
+      sha256 "6215f003a3cab2fa67c99a1937d58148045801bb45fbae7401df402d40d1a3a1"
       define_method(:install) do
         bin.install "overseer"
         bash_completion.install "completions/overseer.bash" => "overseer"
@@ -45,8 +45,8 @@ class Overseer < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/davidolrik/overseer/releases/download/v2.9.0/overseer_Linux_arm64.tar.gz"
-      sha256 "d1d1bb19b3af6ac9ee114298e7cb8b78423554924f1cc5e1c4a1b546ecf95443"
+      url "https://github.com/davidolrik/overseer/releases/download/v2.9.1/overseer_Linux_arm64.tar.gz"
+      sha256 "40375ee0b3dc3f08ad2b6067e8e3d2a9b03fb743dc1cf7cb8176c4897c3b2af6"
       define_method(:install) do
         bin.install "overseer"
         bash_completion.install "completions/overseer.bash" => "overseer"
