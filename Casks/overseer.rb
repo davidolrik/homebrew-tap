@@ -2,15 +2,15 @@
 cask "overseer" do
   app "Overseer.app"
 
-  version "2.15.0"
+  version "2.15.1"
 
   on_macos do
     on_arm do
-      sha256 "22933a87a2ac89bb63c8511b78774f6e0a118229adc031e70c43cc6f57605772"
+      sha256 "770e2a3c5707bb3303c99e67d1d26e4201af32c6cea965537fbf0944632c4ada"
       url "https://github.com/davidolrik/overseer/releases/download/v#{version}/overseer_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "21f2ce90a83f34f9e2c6c3cd067060c506095d6996c46094283eeec9471b2b7a"
+      sha256 "d8f66878a95d00809665298ab3c811ec614566206f68e55e0742ec144b752abb"
       url "https://github.com/davidolrik/overseer/releases/download/v#{version}/overseer_Darwin_x86_64.tar.gz"
     end
   end
